@@ -13,18 +13,20 @@ Related topics such as Site Reliability Engineering, observability, software eng
 - [0. Introduction](#0-introduction)
 - [1. Chaos in Practice](#1-chaos-in-practice)
 - [2. Principles of Chaos Engineering](#2-principles-of-chaos-engineering)
-- [3. Fault Injection](#3-fault-injection)
-- [4. Observability](#4-observability)
-- [5. Incident Management Tool](#5-incident-management-tool)
-- [6. Cost of SEVs](#6-cost-of-sevs)
-- [7. Chaos as a Service](#7-chaos-as-a-service)
-- [8. Gamedays](#8-gamedays)
-- [9. Books](#9-books)
-- [10. Conferences and Talks](#10-conferences-and-talks)
-- [11. Forums and Groups](#11-forums-and-groups)
-- [12. References](#12-references)
-- [13. License](#13-license)
-- [14. Contributing](#14-contributing)
+- [3. Standards & Specifications](#3-standards--specifications)
+- [4. Fault Injection](#4-fault-injection)
+- [5. Observability](#5-observability)
+- [6. Incident Management Tool](#6-incident-management-tool)
+- [7. Cost of SEVs](#7-cost-of-sevs)
+- [8. Chaos as a Service](#8-chaos-as-a-service)
+- [9. Gamedays](#9-gamedays)
+- [10. Books](#10-books)
+- [11. Conferences and Talks](#11-conferences-and-talks)
+- [12. Forums and Groups](#12-forums-and-groups)
+- [13. Documentation](#13-documentation)
+- [14. References](#14-references)
+- [15. License](#15-license)
+- [16. Contributing](#16-contributing)
 
 ## 0. Introduction
 
@@ -81,7 +83,11 @@ More details in the following link ;-)
 
 - [PRINCIPLES OF CHAOS ENGINEERING](https://principlesofchaos.org/)
 
-## 3. Fault Injection
+## 3. Standards & Specifications
+
+Standards, specifications and frameworks that define interoperable chaos engineering practices.
+
+## 4. Fault Injection
 
 ### Generic Tools
 
@@ -287,22 +293,22 @@ More details in the following link ;-)
 - [Chaos Engineering Demo](https://github.com/ericwyles/chaos-engineering-demo) - Resilience4j combined with Chaos Toolkit, Wiremock, and Chaos Monkey for Spring Boot.
 - [How to Create a Kubernetes Cluster on Ubuntu 16.04 with kudeadm and Weave Net](https://www.gremlin.com/community/tutorials/how-to-create-a-kubernetes-cluster-on-ubuntu-16-04-with-kudeadm-and-weave-net/) - Tutorial from Gremlin on setting up a Kubernetes cluster for chaos experiments.
 
-## 4. Observability
+## 5. Observability
 
 <!--lint ignore double-link-->
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
 
-## 5. Incident Management Tool
+## 6. Incident Management Tool
 
 <!--lint ignore double-link-->
 <!--lint ignore double-link-->
 - [My Awesome SRE Repo ;-)](https://github.com/adriannovegil/awesome-sre)
 
-## 6. Cost of SEVs
+## 7. Cost of SEVs
 
 - [Availability Calculator](https://github.com/dastergon/availability-calculator) - Calculate how much downtime should be permitted in your SLA.
 
-## 7. Chaos as a Service
+## 8. Chaos as a Service
 
 - [Gremlin Inc.](https://www.gremlin.com/) - Failure as a Service.
 - [Chaos Engineering Experiment Automation](https://chaostoolkit.org/) - Open-source platform for running automated chaos engineering experiments with extensible drivers.
@@ -316,7 +322,7 @@ More details in the following link ;-)
 - [Proofdock's Chaos Engineering Platform](https://marketplace.visualstudio.com/items?itemName=proofdock.chaos-platform) - A chaos engineering platform that integrates in Azure DevOps and focuses on the Azure cloud platform.
 - [Pystol](https://github.com/pystol/pystol) - Fault injection platform for executing fault injection actions in cloud-native environments in a controlled way.
 
-## 8. Gamedays
+## 9. Gamedays
 
 - [Target: What is a Gameday?](https://tech.target.com/2019/05/09/chaos-engineering-at-Target.html) - Chaos Gamedays experience by Target.
 - [Codecentric: Chaos Engineering Gamedays](https://www.codecentric.de/wissens-hub/blog/chaos-engineering-gameday) - Chaos Gamedays by Codecentric.
@@ -333,7 +339,7 @@ More details in the following link ;-)
 - [GoCardless: All fun and games until you start with Gamedays](https://gocardless.com/blog/game-days-at-gc/) - Article about Chaos Gamedays.
 - [InfoQ: Gamedays - Achieving Resilience through Chaos Engineering](https://www.infoq.com/presentations/gameday-chaos-engineering) - Presentation about Chaos Gamedays.
 
-## 9. Books
+## 10. Books
 
 - [Chaos Engineering: System Resiliency in Practice](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - Comprehensive guide by Casey Rosenthal and Nora Jones covering the discipline of chaos engineering.
 - [Learning Chaos Engineering](https://www.oreilly.com/library/view/learning-chaos-engineering/9781492050995/) - Practical guide to designing and executing controlled experiments to discover system weaknesses.
@@ -342,7 +348,7 @@ More details in the following link ;-)
 <!--lint ignore double-link-->
 - [The Chaos Engineering Collection](https://www.gremlin.com/community/tutorials/chaos-engineering-the-history-principles-and-practice/) - Gremlin's comprehensive guide to the history, principles, and practice of chaos engineering.
 
-## 10. Conferences and Talks
+## 11. Conferences and Talks
 
 - [Chaos Conf](https://www.chaosconf.io/) - Annual conference dedicated to the practice of chaos engineering.
 - [SREcon](https://www.usenix.org/srecon) - USENIX conference covering SRE and chaos engineering topics.
@@ -350,7 +356,7 @@ More details in the following link ;-)
 - [Awesome Chaos Engineering Talks](https://github.com/dastergon/awesome-chaos-engineering#talks) - Curated list of talks on chaos engineering.
 - [Netflix: Mastering Chaos](https://www.youtube.com/watch?v=CZ3wIuvmHeM) - Josh Evans' talk on how Netflix handles chaos at scale.
 
-## 11. Forums and Groups
+## 12. Forums and Groups
 
 <!--lint ignore double-link-->
 - [CNCF Chaos Engineering Working Group](https://groups.google.com/forum/#!forum/chaoseng-wg)
@@ -361,7 +367,19 @@ More details in the following link ;-)
 - [Chaos Engineering LinkedIn Group](https://www.linkedin.com/groups/7057761)
 - [Chaos Engineering Slack Community](https://gremlin.com/community)
 
-## 12. References
+## 13. Documentation
+
+Books, papers, articles and talks for learning about chaos engineering and related practices.
+
+### Books
+
+### Papers
+
+### Articles
+
+### Talks & Videos
+
+## 14. References
 
 - https://kth.diva-portal.org/smash/get/diva2:1707948/SUMMARY01.pdf
 - https://github.com/dastergon/awesome-chaos-engineering
@@ -397,11 +415,11 @@ More details in the following link ;-)
 - https://arxiv.org/abs/1805.05246
 - https://arxiv.org/abs/1812.10706
 
-## 13. License
+## 15. License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 14. Contributing
+## 16. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 

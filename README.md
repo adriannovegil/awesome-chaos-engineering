@@ -361,7 +361,7 @@ Books, papers, articles and talks for learning about chaos engineering and relat
 - [KTH thesis summary on chaos engineering](https://kth.diva-portal.org/smash/get/diva2:1707948/SUMMARY01.pdf) - Academic summary on chaos engineering from KTH.
 - [Maelstrom: Mitigating Datacenter-level Disasters by Draining Interdependent Traffic Safely and Efficiently](https://www.usenix.org/system/files/osdi18-veeraraghavan.pdf) - OSDI 2018 paper on draining interdependent traffic to mitigate datacenter-level disasters.
 - [Simple Testing Can Prevent Most Critical Failures](https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf) - OSDI 2014 analysis of production failures in distributed data-intensive systems.
-- [Automating Failure Testing Research at Internet Scale](https://people.ucsc.edu/~palvaro/fit-ldfi.pdf) - Paper on automating failure testing research at internet scale.
+- [Automating Failure Testing Research at Internet Scale](https://doi.org/10.1145/2987550.2987555) - Paper on automating failure testing research at internet scale.
 - [KTH thesis on chaos engineering](http://kth.diva-portal.org/smash/get/diva2:1366436/FULLTEXT01.pdf) - Academic thesis on chaos engineering from KTH.
 - [Observability and Chaos Engineering on System Calls for Containerized Applications in Docker](https://arxiv.org/pdf/1907.13039.pdf) - arXiv paper on system-call observability and chaos engineering for Docker containers.
 - [Principles of Antifragile Software](https://arxiv.org/abs/1404.3056) - arXiv paper on antifragile software principles.

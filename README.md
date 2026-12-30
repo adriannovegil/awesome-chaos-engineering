@@ -20,13 +20,11 @@ Related topics such as Site Reliability Engineering, observability, software eng
 - [7. Cost of SEVs](#7-cost-of-sevs)
 - [8. Chaos as a Service](#8-chaos-as-a-service)
 - [9. Gamedays](#9-gamedays)
-- [10. Books](#10-books)
-- [11. Conferences and Talks](#11-conferences-and-talks)
-- [12. Forums and Groups](#12-forums-and-groups)
-- [13. Documentation](#13-documentation)
-- [14. References](#14-references)
-- [15. License](#15-license)
-- [16. Contributing](#16-contributing)
+- [10. Forums and Groups](#10-forums-and-groups)
+- [11. Documentation](#11-documentation)
+- [12. References](#12-references)
+- [13. License](#13-license)
+- [14. Contributing](#14-contributing)
 
 ## 0. Introduction
 
@@ -88,6 +86,8 @@ More details in the following link ;-)
 Standards, specifications and frameworks that define interoperable chaos engineering practices.
 
 ## 4. Fault Injection
+
+Tools and techniques for injecting faults into applications, infrastructure and networks.
 
 ### Generic Tools
 
@@ -295,10 +295,14 @@ Standards, specifications and frameworks that define interoperable chaos enginee
 
 ## 5. Observability
 
+Resources and tools for observing systems during and after chaos experiments.
+
 <!--lint ignore double-link-->
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
 
 ## 6. Incident Management Tool
+
+Tools for managing incidents and tracking response during chaos experiments.
 
 <!--lint ignore double-link-->
 <!--lint ignore double-link-->
@@ -306,9 +310,13 @@ Standards, specifications and frameworks that define interoperable chaos enginee
 
 ## 7. Cost of SEVs
 
+Resources for estimating and understanding the cost of service disruptions.
+
 - [Availability Calculator](https://github.com/dastergon/availability-calculator) - Calculate how much downtime should be permitted in your SLA.
 
 ## 8. Chaos as a Service
+
+Platforms and services that provide chaos engineering as a managed offering.
 
 - [Gremlin Inc.](https://www.gremlin.com/) - Failure as a Service.
 - [Chaos Engineering Experiment Automation](https://chaostoolkit.org/) - Open-source platform for running automated chaos engineering experiments with extensible drivers.
@@ -323,6 +331,8 @@ Standards, specifications and frameworks that define interoperable chaos enginee
 - [Pystol](https://github.com/pystol/pystol) - Fault injection platform for executing fault injection actions in cloud-native environments in a controlled way.
 
 ## 9. Gamedays
+
+Guides and resources for planning and running game days.
 
 - [Target: What is a Gameday?](https://tech.target.com/2019/05/09/chaos-engineering-at-Target.html) - Chaos Gamedays experience by Target.
 - [Codecentric: Chaos Engineering Gamedays](https://www.codecentric.de/wissens-hub/blog/chaos-engineering-gameday) - Chaos Gamedays by Codecentric.
@@ -339,24 +349,9 @@ Standards, specifications and frameworks that define interoperable chaos enginee
 - [GoCardless: All fun and games until you start with Gamedays](https://gocardless.com/blog/game-days-at-gc/) - Article about Chaos Gamedays.
 - [InfoQ: Gamedays - Achieving Resilience through Chaos Engineering](https://www.infoq.com/presentations/gameday-chaos-engineering) - Presentation about Chaos Gamedays.
 
-## 10. Books
+## 10. Forums and Groups
 
-- [Chaos Engineering: System Resiliency in Practice](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - Comprehensive guide by Casey Rosenthal and Nora Jones covering the discipline of chaos engineering.
-- [Learning Chaos Engineering](https://www.oreilly.com/library/view/learning-chaos-engineering/9781492050995/) - Practical guide to designing and executing controlled experiments to discover system weaknesses.
-- [Chaos Engineering Observability](https://www.oreilly.com/library/view/chaos-engineering-observability/9781492051046/) - Free report on the intersection of chaos engineering and observability.
-- [Security Chaos Engineering](https://www.oreilly.com/library/view/security-chaos-engineering/9781098113810/) - Sustaining resilience in software and systems by Aaron Rinehart and Kelly Shortridge.
-<!--lint ignore double-link-->
-- [The Chaos Engineering Collection](https://www.gremlin.com/community/tutorials/chaos-engineering-the-history-principles-and-practice/) - Gremlin's comprehensive guide to the history, principles, and practice of chaos engineering.
-
-## 11. Conferences and Talks
-
-- [Chaos Conf](https://www.chaosconf.io/) - Annual conference dedicated to the practice of chaos engineering.
-- [SREcon](https://www.usenix.org/srecon) - USENIX conference covering SRE and chaos engineering topics.
-- [KubeCon Chaos Engineering Track](https://www.cncf.io/kubecon-cloudnativecon-events/) - Chaos engineering sessions at KubeCon + CloudNativeCon.
-- [Awesome Chaos Engineering Talks](https://github.com/dastergon/awesome-chaos-engineering#talks) - Curated list of talks on chaos engineering.
-- [Netflix: Mastering Chaos](https://www.youtube.com/watch?v=CZ3wIuvmHeM) - Josh Evans' talk on how Netflix handles chaos at scale.
-
-## 12. Forums and Groups
+Communities, forums and working groups for chaos engineering practitioners.
 
 <!--lint ignore double-link-->
 - [CNCF Chaos Engineering Working Group](https://groups.google.com/forum/#!forum/chaoseng-wg)
@@ -367,59 +362,78 @@ Standards, specifications and frameworks that define interoperable chaos enginee
 - [Chaos Engineering LinkedIn Group](https://www.linkedin.com/groups/7057761)
 - [Chaos Engineering Slack Community](https://gremlin.com/community)
 
-## 13. Documentation
+## 11. Documentation
 
 Books, papers, articles and talks for learning about chaos engineering and related practices.
 
 ### Books
 
+<!--lint ignore double-link-->
+- [Chaos Engineering: System Resiliency in Practice](https://www.oreilly.com/library/view/chaos-engineering/9781492043850/) - Comprehensive guide by Casey Rosenthal and Nora Jones covering the discipline of chaos engineering.
+- [Learning Chaos Engineering](https://www.oreilly.com/library/view/learning-chaos-engineering/9781492050995/) - Practical guide to designing and executing controlled experiments to discover system weaknesses.
+- [Chaos Engineering Observability](https://www.oreilly.com/library/view/chaos-engineering-observability/9781492051046/) - Free report on the intersection of chaos engineering and observability.
+- [Security Chaos Engineering](https://www.oreilly.com/library/view/security-chaos-engineering/9781098113810/) - Sustaining resilience in software and systems by Aaron Rinehart and Kelly Shortridge.
+- [The Chaos Engineering Collection](https://www.gremlin.com/community/tutorials/chaos-engineering-the-history-principles-and-practice/) - Gremlin's comprehensive guide to the history, principles, and practice of chaos engineering.
+- [Chaos Engineering Book](https://github.com/seeker89/chaos-engineering-book) - Open-source repository for a book on chaos engineering.
+- [Site Reliability Engineering](https://landing.google.com/sre/book.html) - Google's SRE book, covering reliability engineering practices.
+- [Chaos Engineering (InfoQ minibook)](https://www.infoq.com/minibooks/emag-chaos-engineering) - InfoQ minibook on chaos engineering.
+
 ### Papers
+
+- [KTH thesis summary on chaos engineering](https://kth.diva-portal.org/smash/get/diva2:1707948/SUMMARY01.pdf) - Academic summary on chaos engineering from KTH.
+- [Chaos Engineering Working Group whitepaper](https://github.com/chaoseng/wg-chaoseng/blob/master/WHITEPAPER.md) - CNCF Chaos Engineering Working Group whitepaper.
+- [Maelstrom: Mitigating Datacenter-level Disasters by Draining Interdependent Traffic Safely and Efficiently](https://www.usenix.org/system/files/osdi18-veeraraghavan.pdf) - OSDI 2018 paper on draining interdependent traffic to mitigate datacenter-level disasters.
+- [Simple Testing Can Prevent Most Critical Failures](https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf) - OSDI 2014 analysis of production failures in distributed data-intensive systems.
+- [Automating Failure Testing Research at Internet Scale](https://people.ucsc.edu/~palvaro/fit-ldfi.pdf) - Paper on automating failure testing research at internet scale.
+- [KTH thesis on chaos engineering](http://kth.diva-portal.org/smash/get/diva2:1366436/FULLTEXT01.pdf) - Academic thesis on chaos engineering from KTH.
+- [Observability and Chaos Engineering on System Calls for Containerized Applications in Docker](https://arxiv.org/pdf/1907.13039.pdf) - arXiv paper on system-call observability and chaos engineering for Docker containers.
+- [Principles of Antifragile Software](https://arxiv.org/abs/1404.3056) - arXiv paper on antifragile software principles.
+- [Chaos Engineering](https://arxiv.org/abs/1702.05843) - arXiv paper on chaos engineering.
+- [A Platform for Automating Chaos Experiments](https://arxiv.org/abs/1702.05849) - arXiv paper on a platform for automating chaos experiments.
+- [A Chaos Engineering System for Live Analysis and Falsification of Exception-handling in the JVM](https://arxiv.org/abs/1805.05246) - arXiv paper on chaos engineering for JVM exception handling.
+- [TripleAgent: Monitoring, Perturbation and Failure-obliviousness for Automated Resilience Improvement in Java Applications](https://arxiv.org/abs/1812.10706) - arXiv paper on automated resilience improvement in Java applications.
 
 ### Articles
 
-### Talks & Videos
-
-## 14. References
-
-- https://kth.diva-portal.org/smash/get/diva2:1707948/SUMMARY01.pdf
-- https://github.com/dastergon/awesome-chaos-engineering
-- https://github.com/seeker89/chaos-engineering-book
 - [What is security chaos engineering and why is it important?](https://hub.packtpub.com/what-is-security-chaos-engineering-and-why-is-it-important/)
 - [Security Chaos Engineering: A new paradigm for cybersecurity](https://opensource.com/article/18/1/new-paradigm-cybersecurity)
 - [Injecting chaos experiments into security log pipelines](https://opensource.com/article/18/9/injecting-chaos-experiments-security-log-pipelines)
 - [Purple testing and chaos engineering in security experimentation](https://opensource.com/article/18/6/security-experimentation)
 - [A new approach to security instrumentation](https://opensource.com/article/18/4/new-approach-security-instrumentation)
 - [Security Chaos Engineering for Cloud Services](https://medium.com/@run2obtain/from-resilience-to-dependability-security-chaos-engineering-for-cloud-services-9c6d6d152ed2) - From resilience to dependability: security chaos engineering for cloud services.
-- https://github.com/chaoseng/wg-chaoseng/blob/master/WHITEPAPER.md
-- https://www.techrepublic.com/article/chaos-engineering-a-cheat-sheet/
-- https://medium.com/capital-one-tech/4-real-world-scenarios-that-read-like-chaos-engineering-experiments-8dbf40c5f247
-- https://thenewstack.io/gremlins-tammy-butow-on-the-business-side-of-chaos-engineering/
-- https://learnkube.com/blog/kubernetes-chaos-engineering-lessons-learned
-- https://engineering.grab.com/chaos-engineering
-- https://blog.newrelic.com/engineering/chaos-engineering-explained/
-- https://slack.engineering/disasterpiece-theater-slacks-process-for-approachable-chaos-engineering-3434422afb54
-- https://www.usenix.org/system/files/osdi18-veeraraghavan.pdf
-- https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf
-- https://people.ucsc.edu/\~palvaro/fit-ldfi.pdf
-- https://landing.google.com/sre/book.html
-- https://www.infoq.com/minibooks/emag-chaos-engineering
-- https://softwareengineeringdaily.com/2018/02/02/chaos-engineering-with-kolton-andrus/
-- https://blog.codeship.com/embracing-the-chaos-of-chaos-engineering/
-- https://azure.microsoft.com/en-us/blog/inside-azure-search-chaos-engineering/
-- https://www.gremlin.com/blog/the-discipline-of-chaos-engineering/
-- http://kth.diva-portal.org/smash/get/diva2:1366436/FULLTEXT01.pdf
-- https://arxiv.org/pdf/1907.13039.pdf
-- https://arxiv.org/abs/1404.3056
-- https://arxiv.org/abs/1702.05843
-- https://arxiv.org/abs/1702.05849
-- https://arxiv.org/abs/1805.05246
-- https://arxiv.org/abs/1812.10706
+- [Chaos Engineering: A cheat sheet](https://www.techrepublic.com/article/chaos-engineering-a-cheat-sheet/) - Overview of chaos engineering concepts, tools and practices.
+- [4 real-world scenarios that read like chaos engineering experiments](https://medium.com/capital-one-tech/4-real-world-scenarios-that-read-like-chaos-engineering-experiments-8dbf40c5f247) - Capital One examples of real incidents that resemble chaos experiments.
+- [Gremlin's Tammy Butow on the business side of chaos engineering](https://thenewstack.io/gremlins-tammy-butow-on-the-business-side-of-chaos-engineering/) - Interview on the business value of chaos engineering.
+- [Kubernetes chaos engineering lessons learned](https://learnkube.com/blog/kubernetes-chaos-engineering-lessons-learned) - Lessons from running chaos experiments on Kubernetes.
+- [Chaos Engineering at Grab](https://engineering.grab.com/chaos-engineering) - Grab's engineering experience with chaos engineering.
+- [Chaos engineering explained](https://blog.newrelic.com/engineering/chaos-engineering-explained/) - Introduction to chaos engineering principles and practices.
+- [Disasterpiece Theater: Slack's process for approachable chaos engineering](https://slack.engineering/disasterpiece-theater-slacks-process-for-approachable-chaos-engineering-3434422afb54) - Slack's approach to making chaos engineering approachable.
+- [Embracing the chaos of chaos engineering](https://blog.codeship.com/embracing-the-chaos-of-chaos-engineering/) - Practical article on adopting chaos engineering.
+- [Inside Azure Search's chaos engineering](https://azure.microsoft.com/en-us/blog/inside-azure-search-chaos-engineering/) - How Azure Search uses chaos engineering to validate resilience.
+- [The discipline of chaos engineering](https://www.gremlin.com/blog/the-discipline-of-chaos-engineering/) - Gremlin article on the discipline behind chaos engineering.
 
-## 15. License
+### Talks & Videos
+
+- [Chaos Conf](https://www.chaosconf.io/) - Annual conference dedicated to the practice of chaos engineering.
+- [SREcon](https://www.usenix.org/srecon) - USENIX conference covering SRE and chaos engineering topics.
+- [KubeCon Chaos Engineering Track](https://www.cncf.io/kubecon-cloudnativecon-events/) - Chaos engineering sessions at KubeCon + CloudNativeCon.
+- [Netflix: Mastering Chaos](https://www.youtube.com/watch?v=CZ3wIuvmHeM) - Josh Evans' talk on how Netflix handles chaos at scale.
+- [Chaos Engineering with Kolton Andrus](https://softwareengineeringdaily.com/2018/02/02/chaos-engineering-with-kolton-andrus/) - Software Engineering Daily podcast episode on chaos engineering.
+
+## 12. References
+
+External lists and resources related to chaos engineering.
+
+- https://github.com/dastergon/awesome-chaos-engineering
+- [Awesome Chaos Engineering Talks](https://github.com/dastergon/awesome-chaos-engineering#talks) - Curated list of talks on chaos engineering.
+
+## 13. License
+
+This work is released under the CC0 1.0 Universal license.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 16. Contributing
+## 14. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 

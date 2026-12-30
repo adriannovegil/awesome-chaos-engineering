@@ -11,20 +11,18 @@ Related topics such as Site Reliability Engineering, observability, software eng
 ## Contents
 
 - [0. Introduction](#0-introduction)
-- [1. Chaos in Practice](#1-chaos-in-practice)
-- [2. Principles of Chaos Engineering](#2-principles-of-chaos-engineering)
-- [3. Standards & Specifications](#3-standards--specifications)
-- [4. Fault Injection](#4-fault-injection)
-- [5. Observability](#5-observability)
-- [6. Incident Management Tool](#6-incident-management-tool)
-- [7. Cost of SEVs](#7-cost-of-sevs)
-- [8. Chaos as a Service](#8-chaos-as-a-service)
-- [9. Gamedays](#9-gamedays)
-- [10. Forums and Groups](#10-forums-and-groups)
-- [11. Documentation](#11-documentation)
-- [12. References](#12-references)
-- [13. License](#13-license)
-- [14. Contributing](#14-contributing)
+- [1. Concepts & Principles](#1-concepts--principles)
+- [2. Standards & Specifications](#2-standards--specifications)
+- [3. Fault Injection](#3-fault-injection)
+- [4. Examples & Labs](#4-examples--labs)
+- [5. Cost of Incidents](#5-cost-of-incidents)
+- [6. Chaos as a Service](#6-chaos-as-a-service)
+- [7. Game Days](#7-game-days)
+- [8. Forums and Groups](#8-forums-and-groups)
+- [9. Documentation](#9-documentation)
+- [10. References](#10-references)
+- [11. License](#11-license)
+- [12. Contributing](#12-contributing)
 
 ## 0. Introduction
 
@@ -56,7 +54,7 @@ There are at least three good reasons to implement chaos engineering:
 - [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability) - Curated list of observability tools for monitoring, logging, and tracing.
 <!--lint enable double-link-->
 
-## 1. Chaos in Practice
+## 1. Concepts & Principles
 
 To specifically address the uncertainty of distributed systems at scale, Chaos Engineering can be thought of as the facilitation of experiments to uncover systemic weaknesses. These experiments follow four steps:
 
@@ -67,8 +65,6 @@ To specifically address the uncertainty of distributed systems at scale, Chaos E
 
 The harder it is to disrupt the steady state, the more confidence we have in the behavior of the system. If a weakness is uncovered, we now have a target for improvement before that behavior manifests in the system at large.
 
-## 2. Principles of Chaos Engineering
-
 A chaos experiment is defined as the following five points by the Principles of chaos engineering
 
 - Build a Hypothesis around Steady State Behavior
@@ -77,15 +73,14 @@ A chaos experiment is defined as the following five points by the Principles of 
 - Automate Experiments to Run Continuously
 - Minimize Blast Radius
 
-More details in the following link ;-)
-
-- [PRINCIPLES OF CHAOS ENGINEERING](https://principlesofchaos.org/)
-
-## 3. Standards & Specifications
+## 2. Standards & Specifications
 
 Standards, specifications and frameworks that define interoperable chaos engineering practices.
 
-## 4. Fault Injection
+- [Principles of Chaos Engineering](https://principlesofchaos.org/) - The five principles of chaos engineering.
+- [Chaos Engineering Working Group whitepaper](https://github.com/chaoseng/wg-chaoseng/blob/master/WHITEPAPER.md) - CNCF Chaos Engineering Working Group whitepaper.
+
+## 3. Fault Injection
 
 Tools and techniques for injecting faults into applications, infrastructure and networks.
 
@@ -96,7 +91,7 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 - [Chaos Toolkit Turbulence](https://github.com/tmobile/chaostoolkit-turbulence) - Extension for Chaos Toolkit which adds support for Turbulence attacks.
 - [Monarch](https://github.com/tmobile/monarch) - A series of tools for Chaos Toolkit.
 - [Muxy](https://github.com/mefellows/muxy/) - A chaos testing tool for simulating real-world distributed system failures.
-- [Chaos Blade](https://github.com/chaosblade-io/chaosblade) - Experimental tool that follows the principles of Chaos Engineering to simulate common fault scenarios.
+- [ChaosBlade](https://github.com/chaosblade-io/chaosblade) - Experimental tool that follows the principles of Chaos Engineering to simulate common fault scenarios.
 - [Cthulhu](https://github.com/xmatters/cthulhu-chaos-testing) - Chaos Engineering tool that helps evaluating the resiliency of microservice systems in a data-driven manner.
 - [Namazu](https://github.com/osrg/namazu) - Programmable fuzzy scheduler for testing distributed systems.
 - [Chaos Scimmia](https://github.com/joshuamckenty/chaos-scimmia) - Chaos Engineering for Redis.
@@ -106,7 +101,7 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 - [Jepsen](https://github.com/jepsen-io/jepsen) - Framework for testing distributed systems under faults and verifying the correctness of their operation histories.
 - [Simoorg](https://github.com/linkedin/simoorg) - LinkedIn's failure inducer framework for testing the resilience of distributed systems.
 - [Chaos Experimentation Framework](https://github.com/lyft/clutch) - Extensible platform for infrastructure management including Chaos Engineering.
-- [The Simian Army](https://github.com/Netflix/SimianArmy) - Suite of tools from Netflix for keeping your cloud operating in top form (retired).
+- [The Simian Army](https://github.com/Netflix/SimianArmy) - Suite of tools from Netflix for keeping your cloud operating in top form __(Archived)__.
 
 ### CPU
 
@@ -116,7 +111,6 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 
 ### Memory
 
-- [totalChaos](https://github.com/Rayan25062011/totalChaos) - Overloads RAM and simulates system resource exhaustion scenarios.
 
 ### Disk
 
@@ -155,7 +149,7 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 - [Byteman](https://byteman.jboss.org/) - A Swiss Army Knife for Byte Code Manipulation.
 - [Byte-Monkey](https://github.com/mrwilson/byte-monkey) - Bytecode-level fault injection for the JVM via instrumentation.
 - [Perses](https://github.com/nicolasmanic/perses) - A project to cause controlled destruction to a JVM application.
-- [Wiremock](http://wiremock.org/) - API mocking (Service Virtualization) which enables modeling real world faults and delays.
+- [WireMock](http://wiremock.org/) - API mocking (Service Virtualization) which enables modeling real world faults and delays.
 - [MockLab](http://get.mocklab.io/) - API mocking (Service Virtualization) as a service.
 - [Flaw](https://github.com/GaruGaru/flaw) - Injects failures on API calls for local chaos engineering.
 - [Havoc](https://github.com/bchavez/Havoc) - Collection of dangerous code that wreaks havoc in .NET applications for chaos-engineering.
@@ -173,11 +167,11 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 - [Chaos QoaLa](https://github.com/oslabs-beta/ChaosQoaLa) - Chaos engineering tool for injecting failure into JavaScript-backed GraphQL endpoints.
 - [Chaos Reverse-engineering](https://github.com/pcoppens/chaos-re) - Chaos engineering approach by reverse-engineering.
 - [Fault](https://github.com/lingrino/go-fault) - Go HTTP middleware that makes it easy to inject faults into your service.
-- [GORM SQLChaos](https://github.com/u2386/gorm-sqlchaos) - Manipulates DML at program runtime based on GORM callbacks.
 - [Chaos Frontend Toolkit](https://chaos-frontend-toolkit.web.app/) - A set of tools to break your web apps and find ways to improve them.
 
 ### Database
 
+- [GORM SQLChaos](https://github.com/u2386/gorm-sqlchaos) - Manipulates DML at program runtime based on GORM callbacks.
 - [RedFI](https://github.com/openfip/redfi) - Acts as a proxy between the client and Redis with the capability of injecting faults on the fly.
 - [orchestrator](https://github.com/github/orchestrator) - MySQL replication topology management and HA tool, used for controlled failure testing of database clusters.
 
@@ -213,8 +207,6 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 ### Kernel & Operating System
 
 <!--lint ignore double-link-->
-- [stress-ng](https://github.com/ColinIanKing/stress-ng) - Stress test tool for Linux systems covering CPU, memory, I/O, network, and kernel-level stressors.
-- [sysdig](https://github.com/draios/sysdig) - Linux system exploration and troubleshooting tool with first-class support for containers.
 - [libfiu](https://github.com/albertito/libfiu) - C library for fault injection in userspace, including POSIX API failure injection without modifying application code.
 - [bpfki](https://github.com/chaos-mesh/bpfki) - BPF-based kernel fault injection service from the Chaos Mesh ecosystem.
 - [libfaketime](https://github.com/wolfcw/libfaketime) - Library that modifies the time perceived by an application for testing time-dependent behavior.
@@ -247,7 +239,7 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 
 - [Chaos Engine](https://github.com/ThalesGroup/chaos-engine) - Application for creating random Chaos Events in cloud applications to test resiliency.
 
-#### Private Cloud
+#### Kubernetes & Cloud Native
 
 - [Glooshot](https://github.com/solo-io/glooshot) - Chaos engineering framework to help you immunize your service mesh.
 - [kube-monkey](https://github.com/asobti/kube-monkey) - An implementation of Netflix's Chaos Monkey for Kubernetes clusters.
@@ -259,7 +251,7 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 - [krkn](https://github.com/redhat-chaos/krkn) - Chaos and resiliency testing tool for Kubernetes and OpenShift.
 - [kube-burner](https://github.com/cloud-bulldozer/kube-burner) - Kubernetes performance and scale test orchestration toolset.
 - [Chaos Controller](https://github.com/DataDog/chaos-controller) - Kubernetes controller for injecting various systemic failures at scale.
-- [VMware Mangle](https://github.com/vmware-archive/mangle) - Orchestrating Chaos Engineering for vSphere, Docker, Kubernetes, and AWS environments (archived).
+- [VMware Mangle](https://github.com/vmware-archive/mangle) - Orchestrating Chaos Engineering for vSphere, Docker, Kubernetes, and AWS environments __(Archived)__.
 
 #### Amazon AWS
 
@@ -284,44 +276,30 @@ Tools and techniques for injecting faults into applications, infrastructure and 
 - [Chaos Engineering on Google Cloud Platform](https://github.com/cloudchaos/google-cloud-platform) - Experiments and tools for chaos engineering on GCP services and infrastructure.
 - [Chaosgarden](https://github.com/gardener/chaos-engineering) - Chaos Toolkit modules for simulating compute and network outages on AWS, Azure, GCP, OpenStack, and VMware, plus pod disruptions on Kubernetes.
 
-### Example Projects
+## 4. Examples & Labs
+
+Projects and tutorials for practicing chaos engineering.
 
 - [A Chaos Engineering Bootcamp](https://github.com/tammybutow/chaosengineeringbootcamp) - Hands-on workshop materials for learning chaos engineering fundamentals.
 - [HW4](https://github.com/kbalakr/Chaos-Engineering---DevOps-Demo) - Express servers used to implement service topologies.
 - [Serverless Chaos Engineering Demo](https://github.com/gunnargrosch/serverless-chaos-demo) - Demonstrates how to use Failure Injection Layer to perform chaos engineering experiments on a serverless environment.
 - [Chaos Engineering Demo](https://github.com/fazdevils/chaos-engineeing-demo) - Simple project demonstrating chaos engineering with Chaos Monkey and Resilience4J.
-- [Chaos Engineering Demo](https://github.com/ericwyles/chaos-engineering-demo) - Resilience4j combined with Chaos Toolkit, Wiremock, and Chaos Monkey for Spring Boot.
-- [How to Create a Kubernetes Cluster on Ubuntu 16.04 with kudeadm and Weave Net](https://www.gremlin.com/community/tutorials/how-to-create-a-kubernetes-cluster-on-ubuntu-16-04-with-kudeadm-and-weave-net/) - Tutorial from Gremlin on setting up a Kubernetes cluster for chaos experiments.
+- [Chaos Engineering Demo (Resilience4j)](https://github.com/ericwyles/chaos-engineering-demo) - Resilience4j combined with Chaos Toolkit, WireMock, and Chaos Monkey for Spring Boot.
 
-## 5. Observability
-
-Resources and tools for observing systems during and after chaos experiments.
-
-<!--lint ignore double-link-->
-- [My Awesome Observability Repo ;-)](https://github.com/adriannovegil/awesome-observability)
-
-## 6. Incident Management Tool
-
-Tools for managing incidents and tracking response during chaos experiments.
-
-<!--lint ignore double-link-->
-<!--lint ignore double-link-->
-- [My Awesome SRE Repo ;-)](https://github.com/adriannovegil/awesome-sre)
-
-## 7. Cost of SEVs
+## 5. Cost of Incidents
 
 Resources for estimating and understanding the cost of service disruptions.
 
 - [Availability Calculator](https://github.com/dastergon/availability-calculator) - Calculate how much downtime should be permitted in your SLA.
 
-## 8. Chaos as a Service
+## 6. Chaos as a Service
 
 Platforms and services that provide chaos engineering as a managed offering.
 
 - [Gremlin Inc.](https://www.gremlin.com/) - Failure as a Service.
 - [Chaos Engineering Experiment Automation](https://chaostoolkit.org/) - Open-source platform for running automated chaos engineering experiments with extensible drivers.
 - [Chaos Platform](https://github.com/chaostoolkit/chaosplatform) - Chaos Engineering Platform for Everyone.
-- [steadybit](https://www.steadybit.com/) - Chaos Engineering platform that helps to proactively reduce downtime and provide visibility into systems.
+- [Steadybit](https://www.steadybit.com/) - Chaos Engineering platform that helps to proactively reduce downtime and provide visibility into systems.
 - [Cavisson](https://www.cavisson.com/nethavoc-resilience-testing-solution/) - Chaos engineering platform for resilience testing.
 - [Harness Chaos Engineering](https://developer.harness.io/docs/chaos-engineering/) - Enterprise resilience testing platform for running controlled experiments across Kubernetes, Linux, and Windows environments.
 - [Antithesis](https://antithesis.com/) - Deterministic testing platform that runs workloads in a simulated environment to find bugs and verify fault tolerance.
@@ -330,7 +308,7 @@ Platforms and services that provide chaos engineering as a managed offering.
 - [Proofdock's Chaos Engineering Platform](https://marketplace.visualstudio.com/items?itemName=proofdock.chaos-platform) - A chaos engineering platform that integrates in Azure DevOps and focuses on the Azure cloud platform.
 - [Pystol](https://github.com/pystol/pystol) - Fault injection platform for executing fault injection actions in cloud-native environments in a controlled way.
 
-## 9. Gamedays
+## 7. Game Days
 
 Guides and resources for planning and running game days.
 
@@ -349,7 +327,7 @@ Guides and resources for planning and running game days.
 - [GoCardless: All fun and games until you start with Gamedays](https://gocardless.com/blog/game-days-at-gc/) - Article about Chaos Gamedays.
 - [InfoQ: Gamedays - Achieving Resilience through Chaos Engineering](https://www.infoq.com/presentations/gameday-chaos-engineering) - Presentation about Chaos Gamedays.
 
-## 10. Forums and Groups
+## 8. Forums and Groups
 
 Communities, forums and working groups for chaos engineering practitioners.
 
@@ -362,7 +340,7 @@ Communities, forums and working groups for chaos engineering practitioners.
 - [Chaos Engineering LinkedIn Group](https://www.linkedin.com/groups/7057761)
 - [Chaos Engineering Slack Community](https://gremlin.com/community)
 
-## 11. Documentation
+## 9. Documentation
 
 Books, papers, articles and talks for learning about chaos engineering and related practices.
 
@@ -381,7 +359,6 @@ Books, papers, articles and talks for learning about chaos engineering and relat
 ### Papers
 
 - [KTH thesis summary on chaos engineering](https://kth.diva-portal.org/smash/get/diva2:1707948/SUMMARY01.pdf) - Academic summary on chaos engineering from KTH.
-- [Chaos Engineering Working Group whitepaper](https://github.com/chaoseng/wg-chaoseng/blob/master/WHITEPAPER.md) - CNCF Chaos Engineering Working Group whitepaper.
 - [Maelstrom: Mitigating Datacenter-level Disasters by Draining Interdependent Traffic Safely and Efficiently](https://www.usenix.org/system/files/osdi18-veeraraghavan.pdf) - OSDI 2018 paper on draining interdependent traffic to mitigate datacenter-level disasters.
 - [Simple Testing Can Prevent Most Critical Failures](https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf) - OSDI 2014 analysis of production failures in distributed data-intensive systems.
 - [Automating Failure Testing Research at Internet Scale](https://people.ucsc.edu/~palvaro/fit-ldfi.pdf) - Paper on automating failure testing research at internet scale.
@@ -420,20 +397,20 @@ Books, papers, articles and talks for learning about chaos engineering and relat
 - [Netflix: Mastering Chaos](https://www.youtube.com/watch?v=CZ3wIuvmHeM) - Josh Evans' talk on how Netflix handles chaos at scale.
 - [Chaos Engineering with Kolton Andrus](https://softwareengineeringdaily.com/2018/02/02/chaos-engineering-with-kolton-andrus/) - Software Engineering Daily podcast episode on chaos engineering.
 
-## 12. References
+## 10. References
 
 External lists and resources related to chaos engineering.
 
 - https://github.com/dastergon/awesome-chaos-engineering
 - [Awesome Chaos Engineering Talks](https://github.com/dastergon/awesome-chaos-engineering#talks) - Curated list of talks on chaos engineering.
 
-## 13. License
+## 11. License
 
 This work is released under the CC0 1.0 Universal license.
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0)
 
-## 14. Contributing
+## 12. Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
 

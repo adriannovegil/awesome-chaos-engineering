@@ -2,5 +2,6 @@
 https://www.linkedin.com/*
 https://linkedin.com/*
 
-# sharpend.io blocks lychee requests (returns 400 to bots, 200 to browsers)
-https://sharpend.io/*
+# KTH DiVA portal returns 503/rate-limits automated link checkers
+https://kth.diva-portal.org/.*
+http://kth.diva-portal.org/.*
